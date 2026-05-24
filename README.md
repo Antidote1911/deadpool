@@ -4,6 +4,8 @@
 [![Release](https://github.com/Antidote1911/deadpool/actions/workflows/release.yml/badge.svg)](https://github.com/Antidote1911/deadpool/actions/workflows/release.yml)
 [![Latest Release](https://img.shields.io/github/v/release/Antidote1911/deadpool)](https://github.com/Antidote1911/deadpool/releases/latest)
 
+> [Version française](README.fr.md)
+
 # 🔑 Deadpool and Deadpool-CLI
 
 **Deadpool** is a Rust crate to generate secure passwords. **Deadpool-CLI** is a command-line application and **Deadpool** is a graphical interface built on top of it.
